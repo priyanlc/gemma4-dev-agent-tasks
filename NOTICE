@@ -1,0 +1,13 @@
+gemma4-dev-agent-tasks
+Copyright 2026 Priyan Chandrapala
+
+The agent bundles under bundles/ and submission/ (agent.yaml, eval_config.yaml, configs/sampling.yaml,
+prompts/system.md) are modified descendants of "Gemma 4 Agent: Budget-Fit Single Agent" by Wilmer E. Henao
+(Kaggle user verracodeguacas),
+https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent,
+licensed under the Apache License, Version 2.0.
+
+The task-id lists under pools/, heldout/, pool1122/ and spark/ name instances of the SWE-rebench dataset by Nebius
+(https://huggingface.co/datasets/nebius/SWE-rebench), licensed under CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/. Each instance is based on a public repository under its own licence,
+which the dataset records per instance. No task content, repository snapshot or competition data is included.
