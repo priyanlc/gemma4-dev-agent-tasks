@@ -6,9 +6,6 @@ training (GRPO) and held-out evaluation.
 
 > **Related (2026-12-01):** the GRPO trainer, the eight adapter stages and the current SFT tooling live in [`priyanlc/gemma4-dev-agent-training`](https://github.com/priyanlc/gemma4-dev-agent-training) (split from `autoresearch-agent-config`). Scripts under `factory/` here may be older copies of the same files.
 
-Copied on 27 Nov 2026 from the live machines and from `autoresearch-agent-config` (the former `grpo` branch; since 1 Dec `gemma4-dev-agent-training`), which stay the
-working copies. The training code (reward, trainer) is not here; it is in `gemma4-dev-agent-training/grpo`.
-No data, model weights, adapters or credentials are in this repository.
 
 ## Layout
 
